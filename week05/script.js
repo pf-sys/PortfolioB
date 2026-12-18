@@ -99,6 +99,7 @@ async function loadProducts() {
     showError('Unable to load Products. Please check your connection and try again.');
   } finally {
     hideLoading();
+  }
 }
 
 
