@@ -1,13 +1,7 @@
 import Header from './components/Header.jsx';
-<<<<<<< HEAD
 import ProductList from './components/ProductList.jsx';
-import './App.css'; // Import the stylesheet
-=======
-import ProductCard from './components/ProductCard.jsx';
-import './App.css'; // Import the stylesheet
-// TODO Task 3: import ProductList here
->>>>>>> 78fd5a569d22374f912e4e0dc349494848879817
-// TODO Task 4: import ProductStats here
+import ProductStats from './components/ProductStats.jsx';
+import './App.css';
 
 // Sample data taken from product API https://dummyjson.com/products — used in Tasks 1–5
 const PRODUCTS = [
@@ -24,7 +18,6 @@ function App() {
 
   return (
     <div className="app">
-<<<<<<< HEAD
       {/* Warm-up: Header */}
       <Header title="Product Directory" />
 
@@ -32,25 +25,6 @@ function App() {
       <ProductList products={PRODUCTS} />
 
       {/* Task 4: render <ProductStats products={PRODUCTS} /> above the list. */}
-
-=======
-      {/* Warm-up: Header is already imported above.
-          Once you complete Header.jsx, render it here: */}
-      <Header title="Product Directory" />
-
-      {/* Task 1: render a single <ProductCard /> with hardcoded props to test it. */}
-      <ProductCard
-        name ="Test Product"
-        category="beauty"
-        stock={5}
-        availabilityStatus="Low Stock"
-      />
-
-      {/* Task 3: replace the single card with <ProductList products={PRODUCTS} /> */}
-
-      {/* Task 4: render <ProductStats products={PRODUCTS} /> above the list. */}
-
->>>>>>> 78fd5a569d22374f912e4e0dc349494848879817
       {/* Task 5: add an <h2>Beauty Products</h2> heading and
           <ProductList products={beautyProducts} /> below the main list. */}
     </div>
