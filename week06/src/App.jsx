@@ -22,8 +22,10 @@ function App() {
       {/*
         Warm-up: Header is already imported above.
         Once you complete Header.jsx, render it here:
-          <Header title="Product Directory" />
-
+        */  
+        <Header title="Product Directory" />
+        
+        /*
         Task 1: render a single <ProductCard /> with hardcoded props to test it.
 
         Task 3: replace the single card with <ProductList products={PRODUCTS} />
