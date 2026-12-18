@@ -15,6 +15,7 @@ const PRODUCTS = [
 
 function App() {
   // TODO Task 5: derive beautyProducts here using .filter()
+  const beautyProducts = PRODUCTS.filter(product => product.category === 'beauty');
 
   return (
     <div className="app">
@@ -28,6 +29,8 @@ function App() {
       <ProductStats products={PRODUCTS} />
       {/* Task 5: add an <h2>Beauty Products</h2> heading and
           <ProductList products={beautyProducts} /> below the main list. */}
+      <h2>Beauty Products</h2>
+      <ProductList products={beautyProducts} />
     </div>
   );
 }
