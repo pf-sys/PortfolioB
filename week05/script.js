@@ -58,20 +58,27 @@ function displayProducts(products) {
   const container = document.getElementById('product-list');
   //   2. Clear any existing content: container.innerHTML = ''
   container.innerHTML = '';
-  //   3. Loop over the products array using forEach
-  if (products && products.length > 0) {
-    products.forEach(product => {
-      // Create a div element for the product card
-      const card = document.createElement('div');
-      card.className = 'product-card';
-  //   4. For each product, create a <div> element and set its className to   
-  //      'product-card'
-  //   5. Add the product's category and title to the card
-  //   6. Append each card to the container
+
+  products.forEach(product => {
+    const card = document.createElement('div');
+    card.className = 'product-card';
+
+    const category = document.createElement('span');
+    category.className = 'product-category';
+    category.textContent = product.category;
+
+    const title = document.createElement('h2');
+    title.textContent = product.title;
+
+    card.appendChild(category);
+    card.appendChild(title);
+    container.appendChild(card);
+  });
 }
 
 
 // ── Tasks 3–5 – loadProducts ────────────────────────────────────────────────────
+
 
 async function loadProducts() {
   // TODO Task 3: call fetchProducts() and pass the result to displayProducts()
@@ -81,7 +88,17 @@ async function loadProducts() {
   //              do not show the raw error object to the product.
   //
   // TODO Task 5: call showLoading() before the try block.
-  //              Add a finally block that calls hideLoading().
+  //              Add a finally block that calls hideLoading().  }
+  showLoading();
+  try {
+    hideError();
+    const products = await fetchProducts();
+    displayProducts(products);
+  } catch (error) {
+    console.error(error);
+    showError('Unable to load Products. Please check your connection and try again.');
+  } finally {
+    hideLoading();
 }
 
 
@@ -89,5 +106,4 @@ async function loadProducts() {
 
 // TODO Task 3: call loadProducts() here so it runs when the page loads.
 
-
-
+loadProducts();
