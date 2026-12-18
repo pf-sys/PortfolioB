@@ -1,8 +1,8 @@
-function ProductCard({ name, category, stock, availabilityStatus }) {
+function ProductCard({ title, category, stock, availabilityStatus }) {
   return (
     <div className={`product-card ${category === 'beauty' ? 'beauty' : 'fragrance'}`}>
 
-      <h3>{name}</h3>
+      <h3>{title}</h3>
 
       <span className="stock">Stock: {stock}</span>
 
