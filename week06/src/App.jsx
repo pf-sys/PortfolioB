@@ -25,6 +25,7 @@ function App() {
       <ProductList products={PRODUCTS} />
 
       {/* Task 4: render <ProductStats products={PRODUCTS} /> above the list. */}
+      <ProductStats products={PRODUCTS} />
       {/* Task 5: add an <h2>Beauty Products</h2> heading and
           <ProductList products={beautyProducts} /> below the main list. */}
     </div>
